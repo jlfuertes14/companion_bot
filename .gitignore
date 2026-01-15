@@ -1,0 +1,20 @@
+# Arduino/ESP32
+.pio/
+.vscode/
+build/
+output/
+**/*.bin
+**/*.elf
+**/*.hex
+**/*.map
+**/*.one
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+secrets.h
+
+# Large animation files (>50MB)
+reze_dancing*.h
